@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza One - Pizzeria</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-yellow-50 text-gray-800">
+    <header class="bg-red-600 text-white p-6 text-center shadow-lg">
+        <h1 class="text-3xl font-bold">Pizza One</h1>
+        <p class="text-lg">La meilleure pizza en ville.
+          Pour commander, appelez-nous au 09 81 77 32 67</p>
+    </header>
+
+    <nav class="bg-yellow-200 p-4 flex justify-center space-x-6">
+        <a href="#menu" class="hover:text-red-600">Menu</a>
+        <a href="#about" class="hover:text-red-600">À propos</a>
+        <a href="#contact" class="hover:text-red-600">Contact</a>
+    </nav>
+
+    <section id="menu" class="p-8 text-center relative">
+        <h2 class="text-2xl font-semibold mb-6">Notre Menu</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg" class="absolute top-4 left-4 w-24 h-24 rounded-full shadow-md" alt="Pizza décorative">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Eq_it-na_pizza-margherita_sep2005_sml.jpg" class="absolute bottom-4 right-4 w-24 h-24 rounded-full shadow-md" alt="Pizza décorative">
+        <div class="grid md:grid-cols-2 gap-6 text-left mt-12">
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Base Sauce Tomate</h3>
+                <ul class="list-disc list-inside mt-2">
+                    <li>MARGARITA – 7,00€ / 12,00€</li>
+                    <li>REINE – 7,00€ / 12,00€</li>
+                    <li>ORIENTALE – 7,00€ / 12,00€</li>
+                    <li>CALZONE – 7,00€ / 12,00€</li>
+                    <li>NAPOLITAINE – 7,00€ / 12,00€</li>
+                    <li>4 FROMAGES – 7,00€ / 12,00€</li>
+                    <li>... toutes les autres pizzas de l'affiche ...</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Base Crème Fraîche</h3>
+                <ul class="list-disc list-inside mt-2">
+                    <li>BARI – 7,00€ / 12,00€</li>
+                    <li>TARTIFLETTE – 7,00€ / 12,00€</li>
+                    <li>ORIENTAL – 7,00€ / 12,00€</li>
+                    <li>CAMPAGNARDE – 7,00€ / 12,00€</li>
+                    <li>RACLETTE – 7,00€ / 12,00€</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Recette Signature</h3>
+                <ul class="list-disc list-inside mt-2">
+                    <li>LA CANIBALE – 9,00€ / 14,50€</li>
+                    <li>BUFFALO – 9,00€ / 14,50€</li>
+                    <li>CHORIZO – 9,00€ / 14,50€</li>
+                    <li>FRENCH – 9,00€ / 14,50€</li>
+                    <li>LA ONE – 9,00€ / 14,50€</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Compose Ta Panizza</h3>
+                <p class="mt-2">Medium 6,50€ avec boisson 33cl</p>
+                <h4 class="font-semibold mt-2">Choisis une base :</h4>
+                <p>Sauce tomate / Crème fraîche / Barbecue / Algérienne (+0,50€)</p>
+                <h4 class="font-semibold mt-2">Choisis 2 viandes :</h4>
+                <p>Saumon fumé / Jambon / Poulet fumé / Poulet curry / Lardons / Viande hachée / Chorizo / Merguez / Thon (+1,00€)</p>
+                <h4 class="font-semibold mt-2">Choisis 2 légumes :</h4>
+                <p>Oignons rouges / Olives noires / Poivrons / Champignons / Pommes de terre (+0,50€)</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Nos Tex Mex</h3>
+                <ul class="list-disc list-inside mt-2">
+                    <li>Chicken Wings (7 pièces) – 5,00€</li>
+                    <li>Nuggets (7 pièces) – 5,00€</li>
+                    <li>Portion Potatoes – 3,00€</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Nos Desserts</h3>
+                <ul class="list-disc list-inside mt-2">
+                    <li>Tiramisu – 2,50€</li>
+                    <li>Tarte au Daim – 2,50€</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-4">
+                <h3 class="text-xl font-bold text-red-600">Nos Boissons</h3>
+                <ul class="list-disc list-inside mt-2">
+                    <li>33cl – 1,00€</li>
+                    <li>1,5L – 2,50€</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="p-8 text-center">
+        <h2 class="text-2xl font-semibold mb-4">À propos de nous</h2>
+        <p class="max-w-2xl mx-auto">Pizza One est une pizzeria offrant des pizzas fraîches et savoureuses, préparées avec amour et des ingrédients de qualité. Venez goûter la différence !</p>
+    </section>
+
+    <section id="contact" class="p-8 text-center bg-gray-100">
+        <h2 class="text-2xl font-semibold mb-4">Contactez-nous</h2>
+        <p>Téléphone : <a href="tel:0981773267" class="text-red-600 font-bold">09 81 77 32 67</a></p>
+        <p>Adresse : 56 Route de Houdan, Mantes la ville</p>
+    </section>
+
+    <footer class="bg-red-600 text-white p-4 text-center mt-6">
+        <p>&copy; 2025 Pizza One. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
